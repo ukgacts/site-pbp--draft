@@ -1,0 +1,3996 @@
+
+
+<!DOCTYPE html>
+
+<!---
+Copyright 2017 The AMP Start Authors. All Rights Reserved.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+      http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS-IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+-->
+
+<html ⚡="">
+  <head>
+    <meta charset="utf-8" />
+    <title>Index AMP</title>
+    <link
+      rel="canonical"
+      href="https://www.ampstart.com/templates/gallery-inner.amp"
+    />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="amp-google-client-id-api" content="googleanalytics" />
+
+
+
+
+    <script async="" src="https://cdn.ampproject.org/v0.js"></script>
+    <script async custom-element="amp-accordion" src="https://cdn.ampproject.org/v0/amp-accordion-0.1.js"></script>
+    <script async custom-element="amp-fit-text" src="https://cdn.ampproject.org/v0/amp-fit-text-0.1.js"></script>
+    <script async custom-element="amp-carousel" src="https://cdn.ampproject.org/v0/amp-carousel-0.1.js"></script>
+
+    <script async custom-element="amp-video" src="https://cdn.ampproject.org/v0/amp-video-0.1.js"></script>
+
+
+    <script async custom-element="amp-fx-collection" src="https://cdn.ampproject.org/v0/amp-fx-collection-0.1.js"></script>
+
+
+    <style amp-boilerplate="">
+      body {
+        -webkit-animation: -amp-start 8s steps(1, end) 0s 1 normal both;
+        -moz-animation: -amp-start 8s steps(1, end) 0s 1 normal both;
+        -ms-animation: -amp-start 8s steps(1, end) 0s 1 normal both;
+        animation: -amp-start 8s steps(1, end) 0s 1 normal both;
+      }
+      @-webkit-keyframes -amp-start {
+        from {
+          visibility: hidden;
+        }
+        to {
+          visibility: visible;
+        }
+      }
+      @-moz-keyframes -amp-start {
+        from {
+          visibility: hidden;
+        }
+        to {
+          visibility: visible;
+        }
+      }
+      @-ms-keyframes -amp-start {
+        from {
+          visibility: hidden;
+        }
+        to {
+          visibility: visible;
+        }
+      }
+      @-o-keyframes -amp-start {
+        from {
+          visibility: hidden;
+        }
+        to {
+          visibility: visible;
+        }
+      }
+      @keyframes -amp-start {
+        from {
+          visibility: hidden;
+        }
+        to {
+          visibility: visible;
+        }
+      }
+    </style>
+    <noscript
+      ><style amp-boilerplate="">
+        body {
+          -webkit-animation: none;
+          -moz-animation: none;
+          -ms-animation: none;
+          animation: none;
+        }
+      </style></noscript>
+
+    <script
+      custom-element="amp-iframe"
+      src="https://cdn.ampproject.org/v0/amp-iframe-0.1.js"
+      async=""
+    ></script>
+    <script
+      custom-element="amp-carousel"
+      src="https://cdn.ampproject.org/v0/amp-carousel-0.1.js"
+      async=""
+    ></script>
+    <script
+      custom-element="amp-sidebar"
+      src="https://cdn.ampproject.org/v0/amp-sidebar-0.1.js"
+      async=""
+    ></script>
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,600"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Oswald:400"
+      rel="stylesheet"
+    />
+
+
+
+    <style amp-custom="">
+      /*! Bassplate | MIT License | http://github.com/basscss/bassplate */
+
+      /*! Bassplate | MIT License | http://github.com/basscss/bassplate */
+
+      /*! normalize.css v5.0.0 | MIT License | github.com/necolas/normalize.css */
+      html {
+        font-family: sans-serif;
+        line-height: 1.15;
+        -ms-text-size-adjust: 100%;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+      }
+      article,
+      aside,
+      footer,
+      header,
+      nav,
+      section {
+        display: block;
+      }
+      h1 {
+        font-size: 2em;
+        margin: 0.67em 0;
+      }
+      figcaption,
+      figure,
+      main {
+        display: block;
+      }
+      figure {
+        margin: 1em 40px;
+      }
+      hr {
+        box-sizing: content-box;
+        height: 0;
+        overflow: visible;
+      }
+      pre {
+        font-family: monospace, monospace;
+        font-size: 1em;
+      }
+      a {
+        background-color: transparent;
+        -webkit-text-decoration-skip: objects;
+      }
+      a:active,
+      a:hover {
+        outline-width: 0;
+      }
+      abbr[title] {
+        border-bottom: none;
+        text-decoration: underline;
+        text-decoration: underline dotted;
+      }
+      b,
+      strong {
+        font-weight: inherit;
+        font-weight: bolder;
+      }
+      code,
+      kbd,
+      samp {
+        font-family: monospace, monospace;
+        font-size: 1em;
+      }
+      dfn {
+        font-style: italic;
+      }
+      mark {
+        background-color: #ff0;
+        color: #000;
+      }
+      small {
+        font-size: 80%;
+      }
+      sub,
+      sup {
+        font-size: 75%;
+        line-height: 0;
+        position: relative;
+        vertical-align: baseline;
+      }
+      sub {
+        bottom: -0.25em;
+      }
+      sup {
+        top: -0.5em;
+      }
+      audio,
+      video {
+        display: inline-block;
+      }
+      audio:not([controls]) {
+        display: none;
+        height: 0;
+      }
+      img {
+        border-style: none;
+      }
+      svg:not(:root) {
+        overflow: hidden;
+      }
+      button,
+      input,
+      optgroup,
+      select,
+      textarea {
+        font-family: sans-serif;
+        font-size: 100%;
+        line-height: 1.15;
+        margin: 0;
+      }
+      button,
+      input {
+        overflow: visible;
+      }
+      button,
+      select {
+        text-transform: none;
+      }
+      [type='reset'],
+      [type='submit'],
+      button,
+      html [type='button'] {
+        -webkit-appearance: button;
+      }
+      [type='button']::-moz-focus-inner,
+      [type='reset']::-moz-focus-inner,
+      [type='submit']::-moz-focus-inner,
+      button::-moz-focus-inner {
+        border-style: none;
+        padding: 0;
+      }
+      [type='button']:-moz-focusring,
+      [type='reset']:-moz-focusring,
+      [type='submit']:-moz-focusring,
+      button:-moz-focusring {
+        outline: 1px dotted ButtonText;
+      }
+      fieldset {
+        border: 1px solid silver;
+        margin: 0 2px;
+        padding: 0.35em 0.625em 0.75em;
+      }
+      legend {
+        box-sizing: border-box;
+        color: inherit;
+        display: table;
+        max-width: 100%;
+        padding: 0;
+        white-space: normal;
+      }
+      progress {
+        display: inline-block;
+        vertical-align: baseline;
+      }
+      textarea {
+        overflow: auto;
+      }
+      [type='checkbox'],
+      [type='radio'] {
+        box-sizing: border-box;
+        padding: 0;
+      }
+      [type='number']::-webkit-inner-spin-button,
+      [type='number']::-webkit-outer-spin-button {
+        height: auto;
+      }
+      [type='search'] {
+        -webkit-appearance: textfield;
+        outline-offset: -2px;
+      }
+      [type='search']::-webkit-search-cancel-button,
+      [type='search']::-webkit-search-decoration {
+        -webkit-appearance: none;
+      }
+      ::-webkit-file-upload-button {
+        -webkit-appearance: button;
+        font: inherit;
+      }
+      details,
+      menu {
+        display: block;
+      }
+      summary {
+        display: list-item;
+      }
+      canvas {
+        display: inline-block;
+      }
+      [hidden],
+      template {
+        display: none;
+      }
+      .h00 {
+        font-size: 4rem;
+      }
+      .h0,
+      .h1 {
+        font-size: 3rem;
+      }
+      .h2 {
+        font-size: 2rem;
+      }
+      .h3 {
+        font-size: 1.5rem;
+      }
+      .h4 {
+        font-size: 1.125rem;
+      }
+      .h5 {
+        font-size: 0.875rem;
+      }
+      .h6 {
+        font-size: 0.75rem;
+      }
+      .font-family-inherit {
+        font-family: inherit;
+      }
+      .font-size-inherit {
+        font-size: inherit;
+      }
+      .text-decoration-none {
+        text-decoration: none;
+      }
+      .bold {
+        font-weight: 700;
+      }
+      .regular {
+        font-weight: 400;
+      }
+      .italic {
+        font-style: italic;
+      }
+      .caps {
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+      }
+      .left-align {
+        text-align: left;
+      }
+      .center {
+        text-align: center;
+      }
+      .right-align {
+        text-align: right;
+      }
+      .justify {
+        text-align: justify;
+      }
+      .nowrap {
+        white-space: nowrap;
+      }
+      .break-word {
+        word-wrap: break-word;
+      }
+      .line-height-1 {
+        line-height: 1rem;
+      }
+      .line-height-2 {
+        line-height: 1.125rem;
+      }
+      .line-height-3 {
+        line-height: 1.5rem;
+      }
+      .line-height-4 {
+        line-height: 2rem;
+      }
+      .list-style-none {
+        list-style: none;
+      }
+      .underline {
+        text-decoration: underline;
+      }
+      .truncate {
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .list-reset {
+        list-style: none;
+        padding-left: 0;
+      }
+      .inline {
+        display: inline;
+      }
+      .block {
+        display: block;
+      }
+      .inline-block {
+        display: inline-block;
+      }
+      .table {
+        display: table;
+      }
+      .table-cell {
+        display: table-cell;
+      }
+      .overflow-hidden {
+        overflow: hidden;
+      }
+      .overflow-scroll {
+        overflow: scroll;
+      }
+      .overflow-auto {
+        overflow: auto;
+      }
+      .clearfix:after,
+      .clearfix:before {
+        content: ' ';
+        display: table;
+      }
+      .clearfix:after {
+        clear: both;
+      }
+      .left {
+        float: left;
+      }
+      .right {
+        float: right;
+      }
+      .fit {
+        max-width: 100%;
+      }
+      .max-width-1 {
+        max-width: 24rem;
+      }
+      .max-width-2 {
+        max-width: 32rem;
+      }
+      .max-width-3 {
+        max-width: 48rem;
+      }
+      .max-width-4 {
+        max-width: 64rem;
+      }
+      .border-box {
+        box-sizing: border-box;
+      }
+      .align-baseline {
+        vertical-align: baseline;
+      }
+      .align-top {
+        vertical-align: top;
+      }
+      .align-middle {
+        vertical-align: middle;
+      }
+      .align-bottom {
+        vertical-align: bottom;
+      }
+      .m0 {
+        margin: 0;
+      }
+      .mt0 {
+        margin-top: 0;
+      }
+      .mr0 {
+        margin-right: 0;
+      }
+      .mb0 {
+        margin-bottom: 0;
+      }
+      .ml0,
+      .mx0 {
+        margin-left: 0;
+      }
+      .mx0 {
+        margin-right: 0;
+      }
+      .my0 {
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+      .m1 {
+        margin: 0.5rem;
+      }
+      .mt1 {
+        margin-top: 0.5rem;
+      }
+      .mr1 {
+        margin-right: 0.5rem;
+      }
+      .mb1 {
+        margin-bottom: 0.5rem;
+      }
+      .ml1,
+      .mx1 {
+        margin-left: 0.5rem;
+      }
+      .mx1 {
+        margin-right: 0.5rem;
+      }
+      .my1 {
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+      }
+      .m2 {
+        margin: 1rem;
+      }
+      .mt2 {
+        margin-top: 1rem;
+      }
+      .mr2 {
+        margin-right: 1rem;
+      }
+      .mb2 {
+        margin-bottom: 1rem;
+      }
+      .ml2,
+      .mx2 {
+        margin-left: 1rem;
+      }
+      .mx2 {
+        margin-right: 1rem;
+      }
+      .my2 {
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+      }
+      .m3 {
+        margin: 1.5rem;
+      }
+      .mt3 {
+        margin-top: 1.5rem;
+      }
+      .mr3 {
+        margin-right: 1.5rem;
+      }
+      .mb3 {
+        margin-bottom: 1.5rem;
+      }
+      .ml3,
+      .mx3 {
+        margin-left: 1.5rem;
+      }
+      .mx3 {
+        margin-right: 1.5rem;
+      }
+      .my3 {
+        margin-top: 1.5rem;
+        margin-bottom: 1.5rem;
+      }
+      .m4 {
+        margin: 2rem;
+      }
+      .mt4 {
+        margin-top: 2rem;
+      }
+      .mr4 {
+        margin-right: 2rem;
+      }
+      .mb4 {
+        margin-bottom: 2rem;
+      }
+      .ml4,
+      .mx4 {
+        margin-left: 2rem;
+      }
+      .mx4 {
+        margin-right: 2rem;
+      }
+      .my4 {
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+      }
+      .mxn1 {
+        margin-left: calc(0.5rem * -1);
+        margin-right: calc(0.5rem * -1);
+      }
+      .mxn2 {
+        margin-left: calc(1rem * -1);
+        margin-right: calc(1rem * -1);
+      }
+      .mxn3 {
+        margin-left: calc(1.5rem * -1);
+        margin-right: calc(1.5rem * -1);
+      }
+      .mxn4 {
+        margin-left: calc(2rem * -1);
+        margin-right: calc(2rem * -1);
+      }
+      .m-auto {
+        margin: auto;
+      }
+      .mt-auto {
+        margin-top: auto;
+      }
+      .mr-auto {
+        margin-right: auto;
+      }
+      .mb-auto {
+        margin-bottom: auto;
+      }
+      .ml-auto,
+      .mx-auto {
+        margin-left: auto;
+      }
+      .mx-auto {
+        margin-right: auto;
+      }
+      .my-auto {
+        margin-top: auto;
+        margin-bottom: auto;
+      }
+      .p0 {
+        padding: 0;
+      }
+      .pt0 {
+        padding-top: 0;
+      }
+      .pr0 {
+        padding-right: 0;
+      }
+      .pb0 {
+        padding-bottom: 0;
+      }
+      .pl0,
+      .px0 {
+        padding-left: 0;
+      }
+      .px0 {
+        padding-right: 0;
+      }
+      .py0 {
+        padding-top: 0;
+        padding-bottom: 0;
+      }
+      .p1 {
+        padding: 0.5rem;
+      }
+      .pt1 {
+        padding-top: 0.5rem;
+      }
+      .pr1 {
+        padding-right: 0.5rem;
+      }
+      .pb1 {
+        padding-bottom: 0.5rem;
+      }
+      .pl1 {
+        padding-left: 0.5rem;
+      }
+      .py1 {
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+      }
+      .px1 {
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+      }
+      .p2 {
+        padding: 1rem;
+      }
+      .pt2 {
+        padding-top: 1rem;
+      }
+      .pr2 {
+        padding-right: 1rem;
+      }
+      .pb2 {
+        padding-bottom: 1rem;
+      }
+      .pl2 {
+        padding-left: 1rem;
+      }
+      .py2 {
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+      }
+      .px2 {
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+      .p3 {
+        padding: 1.5rem;
+      }
+      .pt3 {
+        padding-top: 1.5rem;
+      }
+      .pr3 {
+        padding-right: 1.5rem;
+      }
+      .pb3 {
+        padding-bottom: 1.5rem;
+      }
+      .pl3 {
+        padding-left: 1.5rem;
+      }
+      .py3 {
+        padding-top: 1.5rem;
+        padding-bottom: 1.5rem;
+      }
+      .px3 {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+      }
+      .p4 {
+        padding: 2rem;
+      }
+      .pt4 {
+        padding-top: 2rem;
+      }
+      .pr4 {
+        padding-right: 2rem;
+      }
+      .pb4 {
+        padding-bottom: 2rem;
+      }
+      .pl4 {
+        padding-left: 2rem;
+      }
+      .py4 {
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+      }
+      .px4 {
+        padding-left: 2rem;
+        padding-right: 2rem;
+      }
+      .col {
+        float: left;
+      }
+      .col,
+      .col-right {
+        box-sizing: border-box;
+      }
+      .col-right {
+        float: right;
+      }
+      .col-1 {
+        width: 8.33333%;
+      }
+      .col-2 {
+        width: 16.66667%;
+      }
+      .col-3 {
+        width: 25%;
+      }
+      .col-4 {
+        width: 33.33333%;
+      }
+      .col-5 {
+        width: 41.66667%;
+      }
+      .col-6 {
+        width: 50%;
+      }
+      .col-7 {
+        width: 58.33333%;
+      }
+      .col-8 {
+        width: 66.66667%;
+      }
+      .col-9 {
+        width: 75%;
+      }
+      .col-10 {
+        width: 83.33333%;
+      }
+      .col-11 {
+        width: 91.66667%;
+      }
+      .col-12 {
+        width: 100%;
+      }
+      @media (min-width: 40.06rem) {
+        .sm-col {
+          float: left;
+          box-sizing: border-box;
+        }
+        .sm-col-right {
+          float: right;
+          box-sizing: border-box;
+        }
+        .sm-col-1 {
+          width: 8.33333%;
+        }
+        .sm-col-2 {
+          width: 16.66667%;
+        }
+        .sm-col-3 {
+          width: 25%;
+        }
+        .sm-col-4 {
+          width: 33.33333%;
+        }
+        .sm-col-5 {
+          width: 41.66667%;
+        }
+        .sm-col-6 {
+          width: 50%;
+        }
+        .sm-col-7 {
+          width: 58.33333%;
+        }
+        .sm-col-8 {
+          width: 66.66667%;
+        }
+        .sm-col-9 {
+          width: 75%;
+        }
+        .sm-col-10 {
+          width: 83.33333%;
+        }
+        .sm-col-11 {
+          width: 91.66667%;
+        }
+        .sm-col-12 {
+          width: 100%;
+        }
+      }
+      @media (min-width: 52.06rem) {
+        .md-col {
+          float: left;
+          box-sizing: border-box;
+        }
+        .md-col-right {
+          float: right;
+          box-sizing: border-box;
+        }
+        .md-col-1 {
+          width: 8.33333%;
+        }
+        .md-col-2 {
+          width: 16.66667%;
+        }
+        .md-col-3 {
+          width: 25%;
+        }
+        .md-col-4 {
+          width: 33.33333%;
+        }
+        .md-col-5 {
+          width: 41.66667%;
+        }
+        .md-col-6 {
+          width: 50%;
+        }
+        .md-col-7 {
+          width: 58.33333%;
+        }
+        .md-col-8 {
+          width: 66.66667%;
+        }
+        .md-col-9 {
+          width: 75%;
+        }
+        .md-col-10 {
+          width: 83.33333%;
+        }
+        .md-col-11 {
+          width: 91.66667%;
+        }
+        .md-col-12 {
+          width: 100%;
+        }
+      }
+      @media (min-width: 64.06rem) {
+        .lg-col {
+          float: left;
+          box-sizing: border-box;
+        }
+        .lg-col-right {
+          float: right;
+          box-sizing: border-box;
+        }
+        .lg-col-1 {
+          width: 8.33333%;
+        }
+        .lg-col-2 {
+          width: 16.66667%;
+        }
+        .lg-col-3 {
+          width: 25%;
+        }
+        .lg-col-4 {
+          width: 33.33333%;
+        }
+        .lg-col-5 {
+          width: 41.66667%;
+        }
+        .lg-col-6 {
+          width: 50%;
+        }
+        .lg-col-7 {
+          width: 58.33333%;
+        }
+        .lg-col-8 {
+          width: 66.66667%;
+        }
+        .lg-col-9 {
+          width: 75%;
+        }
+        .lg-col-10 {
+          width: 83.33333%;
+        }
+        .lg-col-11 {
+          width: 91.66667%;
+        }
+        .lg-col-12 {
+          width: 100%;
+        }
+      }
+      .flex {
+        display: -ms-flexbox;
+        display: flex;
+      }
+      @media (min-width: 40.06rem) {
+        .sm-flex {
+          display: -ms-flexbox;
+          display: flex;
+        }
+      }
+      @media (min-width: 52.06rem) {
+        .md-flex {
+          display: -ms-flexbox;
+          display: flex;
+        }
+      }
+      @media (min-width: 64.06rem) {
+        .lg-flex {
+          display: -ms-flexbox;
+          display: flex;
+        }
+      }
+      .flex-column {
+        -ms-flex-direction: column;
+        flex-direction: column;
+      }
+      .flex-wrap {
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+      }
+      .items-start {
+        -ms-flex-align: start;
+        align-items: flex-start;
+      }
+      .items-end {
+        -ms-flex-align: end;
+        align-items: flex-end;
+      }
+      .items-center {
+        -ms-flex-align: center;
+        align-items: center;
+      }
+      .items-baseline {
+        -ms-flex-align: baseline;
+        align-items: baseline;
+      }
+      .items-stretch {
+        -ms-flex-align: stretch;
+        align-items: stretch;
+      }
+      .self-start {
+        -ms-flex-item-align: start;
+        align-self: flex-start;
+      }
+      .self-end {
+        -ms-flex-item-align: end;
+        align-self: flex-end;
+      }
+      .self-center {
+        -ms-flex-item-align: center;
+        -ms-grid-row-align: center;
+        align-self: center;
+      }
+      .self-baseline {
+        -ms-flex-item-align: baseline;
+        align-self: baseline;
+      }
+      .self-stretch {
+        -ms-flex-item-align: stretch;
+        -ms-grid-row-align: stretch;
+        align-self: stretch;
+      }
+      .justify-start {
+        -ms-flex-pack: start;
+        justify-content: flex-start;
+      }
+      .justify-end {
+        -ms-flex-pack: end;
+        justify-content: flex-end;
+      }
+      .justify-center {
+        -ms-flex-pack: center;
+        justify-content: center;
+      }
+      .justify-between {
+        -ms-flex-pack: justify;
+        justify-content: space-between;
+      }
+      .justify-around {
+        -ms-flex-pack: distribute;
+        justify-content: space-around;
+      }
+      .justify-evenly {
+        -ms-flex-pack: space-evenly;
+        justify-content: space-evenly;
+      }
+      .content-start {
+        -ms-flex-line-pack: start;
+        align-content: flex-start;
+      }
+      .content-end {
+        -ms-flex-line-pack: end;
+        align-content: flex-end;
+      }
+      .content-center {
+        -ms-flex-line-pack: center;
+        align-content: center;
+      }
+      .content-between {
+        -ms-flex-line-pack: justify;
+        align-content: space-between;
+      }
+      .content-around {
+        -ms-flex-line-pack: distribute;
+        align-content: space-around;
+      }
+      .content-stretch {
+        -ms-flex-line-pack: stretch;
+        align-content: stretch;
+      }
+      .flex-auto {
+        -ms-flex: 1 1 auto;
+        flex: 1 1 auto;
+        min-width: 0;
+        min-height: 0;
+      }
+      .flex-none {
+        -ms-flex: none;
+        flex: none;
+      }
+      .order-0 {
+        -ms-flex-order: 0;
+        order: 0;
+      }
+      .order-1 {
+        -ms-flex-order: 1;
+        order: 1;
+      }
+      .order-2 {
+        -ms-flex-order: 2;
+        order: 2;
+      }
+      .order-3 {
+        -ms-flex-order: 3;
+        order: 3;
+      }
+      .order-last {
+        -ms-flex-order: 99999;
+        order: 99999;
+      }
+      .relative {
+        position: relative;
+      }
+      .absolute {
+        position: absolute;
+      }
+      .fixed {
+        position: fixed;
+      }
+      .top-0 {
+        top: 0;
+      }
+      .right-0 {
+        right: 0;
+      }
+      .bottom-0 {
+        bottom: 0;
+      }
+      .left-0 {
+        left: 0;
+      }
+      .z1 {
+        z-index: 1;
+      }
+      .z2 {
+        z-index: 2;
+      }
+      .z3 {
+        z-index: 3;
+      }
+      .z4 {
+        z-index: 4;
+      }
+      .border {
+        border-style: solid;
+        border-width: 1px;
+      }
+      .border-top {
+        border-top-style: solid;
+        border-top-width: 1px;
+      }
+      .border-right {
+        border-right-style: solid;
+        border-right-width: 1px;
+      }
+      .border-bottom {
+        border-bottom-style: solid;
+        border-bottom-width: 1px;
+      }
+      .border-left {
+        border-left-style: solid;
+        border-left-width: 1px;
+      }
+      .border-none {
+        border: 0;
+      }
+      .rounded {
+        border-radius: 3px;
+      }
+      .circle {
+        border-radius: 50%;
+      }
+      .rounded-top {
+        border-radius: 3px 3px 0 0;
+      }
+      .rounded-right {
+        border-radius: 0 3px 3px 0;
+      }
+      .rounded-bottom {
+        border-radius: 0 0 3px 3px;
+      }
+      .rounded-left {
+        border-radius: 3px 0 0 3px;
+      }
+      .not-rounded {
+        border-radius: 0;
+      }
+      .hide {
+        position: absolute;
+        height: 1px;
+        width: 1px;
+        overflow: hidden;
+        clip: rect(1px, 1px, 1px, 1px);
+      }
+      @media (max-width: 40rem) {
+        .xs-hide {
+          display: none;
+        }
+      }
+      @media (min-width: 40.06rem) and (max-width: 52rem) {
+        .sm-hide {
+          display: none;
+        }
+      }
+      @media (min-width: 52.06rem) and (max-width: 64rem) {
+        .md-hide {
+          display: none;
+        }
+      }
+      @media (min-width: 64.06rem) {
+        .lg-hide {
+          display: none;
+        }
+      }
+      .display-none {
+        display: none;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        background: #fff;
+        color: #4a4a4a;
+        font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
+          Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, Arial,
+          sans-serif;
+        min-width: 315px;
+        overflow-x: hidden;
+        font-smooth: always;
+        -webkit-font-smoothing: antialiased;
+      }
+      main {
+        max-width: 700px;
+        margin: 0 auto;
+      }
+      p {
+        padding: 0;
+        margin: 0;
+      }
+      .ampstart-accent {
+        color: #003f93;
+      }
+      #content:target {
+        margin-top: calc(0px - 3.5rem);
+        padding-top: 3.5rem;
+      }
+      .ampstart-title-lg {
+        font-size: 3rem;
+        line-height: 3.5rem;
+        letter-spacing: 0.06rem;
+      }
+      .ampstart-title-md {
+        font-size: 2rem;
+        line-height: 2.5rem;
+        letter-spacing: 0.06rem;
+      }
+      .ampstart-title-sm {
+        font-size: 1.5rem;
+        line-height: 2rem;
+        letter-spacing: 0.06rem;
+      }
+      .ampstart-subtitle,
+      body {
+        line-height: 1.5rem;
+        letter-spacing: normal;
+      }
+      .ampstart-subtitle {
+        color: #003f93;
+        font-size: 1rem;
+      }
+      .ampstart-byline,
+      .ampstart-caption,
+      .ampstart-hint,
+      .ampstart-label {
+        font-size: 0.875rem;
+        color: #4f4f4f;
+        line-height: 1.125rem;
+        letter-spacing: 0.06rem;
+        background-color: #f3f0ed;
+      }
+      .ampstart-label {
+        text-transform: uppercase;
+      }
+      .ampstart-footer,
+      .ampstart-small-text {
+        font-size: 0.75rem;
+        line-height: 1rem;
+        letter-spacing: 0.06rem;
+      }
+      .ampstart-card {
+        box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.14),
+          0 1px 1px -1px rgba(0, 0, 0, 0.14), 0 1px 5px 0 rgba(0, 0, 0, 0.12);
+      }
+      .h1,
+      h1 {
+        font-size: 3rem;
+        line-height: 3.5rem;
+      }
+      .h2,
+      h2 {
+        font-size: 2rem;
+        line-height: 2.5rem;
+      }
+      .h3,
+      h3 {
+        font-size: 1.5rem;
+        line-height: 2rem;
+      }
+      .h4,
+      h4 {
+        font-size: 1.125rem;
+        line-height: 1.5rem;
+      }
+      .h5,
+      h5 {
+        font-size: 0.875rem;
+        line-height: 1.125rem;
+      }
+      .h6,
+      h6 {
+        font-size: 0.75rem;
+        line-height: 1rem;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        margin: 0;
+        padding: 0;
+        font-weight: 400;
+        letter-spacing: 0.06rem;
+      }
+      a,
+      a:active,
+      a:visited {
+        color: inherit;
+      }
+      .ampstart-btn {
+        font-family: inherit;
+        font-weight: inherit;
+        font-size: 1rem;
+        line-height: 1.125rem;
+        padding: 0.7em 0.8em;
+        text-decoration: none;
+        white-space: nowrap;
+        word-wrap: normal;
+        vertical-align: middle;
+        cursor: pointer;
+        background-color: #3f4ae6;
+        border: 1px solid #fff;
+      }
+      .ampstart-btn:visited {
+        color: #fff;
+      }
+      .ampstart-btn-secondary {
+        background-color: #ff5774;
+        color: #000;
+        border: 1px solid #000;
+      }
+      .ampstart-btn-secondary:visited {
+        color: #000;
+      }
+      .ampstart-btn:active .ampstart-btn:focus {
+        opacity: 0.8;
+      }
+      .ampstart-btn[disabled],
+      .ampstart-btn[disabled]:active,
+      .ampstart-btn[disabled]:focus,
+      .ampstart-btn[disabled]:hover {
+        opacity: 0.5;
+        outline: 0;
+        cursor: default;
+      }
+      .ampstart-dropcap:first-letter {
+        color: #000;
+        font-size: 3rem;
+        font-weight: 700;
+        float: left;
+        overflow: hidden;
+        line-height: 3rem;
+        margin-left: 0;
+        margin-right: 0.5rem;
+      }
+      .ampstart-initialcap {
+        padding-top: 1rem;
+        margin-top: 1.5rem;
+      }
+      .ampstart-initialcap:first-letter {
+        color: #000;
+        font-size: 3rem;
+        font-weight: 700;
+        margin-left: -2px;
+      }
+      .ampstart-pullquote {
+        border: none;
+        border-left: 4px solid #3f4ae6;
+        font-size: 1.5rem;
+        padding-left: 1.5rem;
+      }
+      body {
+        color: #000;
+        font-family: Poppins, -apple-system, BlinkMacSystemFont, Segoe UI,
+          Roboto, sans-serif;
+        line-height: 1.6;
+      }
+      .gallery-base-content {
+        background: #fff;
+        overflow-x: hidden;
+      }
+      .gallery-base-container {
+        position: relative;
+        width: calc(0.46 * 100vw + 9.375 * 1.025rem);
+        max-width: 50rem;
+      }
+
+      @media (max-width: 52.06rem) {
+        .gallery-base-container {
+      
+        width: calc(0.46 * 100vw + 11.375 * 1.025rem);
+      
+      }
+
+      }
+
+
+
+
+
+
+      .gallery-base-invert {
+        color: #fff;
+        mix-blend-mode: difference;
+        -webkit-font-smoothing: antialiased;
+      }
+      .ampstart-headerbar {
+        z-index: 1;
+      }
+      .gallery-base-callout {
+        margin: 0 0 3.5rem;
+        font-size: 1.25rem;
+        color: #3f4ae6;
+        font-weight: 500;
+      }
+      .gallery-base-section:not(:last-child) {
+        margin-bottom: 1.5rem;
+      }
+      .gallery-base-rich-text h2 {
+        font-size: 2rem;
+      }
+      .gallery-base-rich-text address,
+      .gallery-base-rich-text h2 {
+        
+        letter-spacing: 0.05rem;
+      }
+      .gallery-base-rich-text address {
+        font-size: 1.125rem;
+        font-style: normal;
+      }
+      .gallery-base-rich-text p {
+        line-height: 1.8;
+      }
+
+      @media (max-width: 52.06rem) {
+        .gallery-base-rich-text p {
+        line-height: 16.8px;
+      }
+
+      }
+
+
+
+      .gallery-base-rich-text blockquote {
+        margin: 0;
+        font-size: 1.5rem;
+  color: #000;
+  font-weight: 600;
+      }
+      .gallery-base-section {
+        font-size: 1rem;
+        position:relative;
+      }
+      .gallery-inner-offset-img {
+        margin-left: 0;
+      }
+      @media (min-width: 40.06rem) {
+        .gallery-inner-offset-img {
+          margin-left: -6.25rem;
+        }
+      }
+      .gallery-inner-background-1 {
+        position: absolute;
+        width: calc(20vmin + 12.5 * 1rem);
+        left: calc(20vw - 10 * 1rem);
+        top: 140vh;
+        overflow: hidden;
+      }
+      .gallery-inner-background-2 {
+        position: fixed;
+        width: calc(100vmin + 25 * 1rem);
+        left: 40vw;
+        top: 10vh;
+        overflow: hidden;
+      }
+      .gallery-inner-perspective {
+        perspective: 2500px;
+        transform-style: preserve-3d;
+      }
+      .gallery-inner-3d-row {
+        margin-bottom: 24rem;
+        padding-bottom: 120%;
+        position: relative;
+      }
+      @media (min-width: 52.06rem) {
+        .gallery-inner-3d-row {
+          margin-bottom: 0;
+          padding-bottom: 40%;
+        }
+      }
+      .gallery-inner-3d-row-img-center,
+      .gallery-inner-3d-row-img-left,
+      .gallery-inner-3d-row-img-right {
+        position: absolute;
+        transition: transform 0.5s;
+      }
+      .gallery-inner-3d-row-img-center amp-img,
+      .gallery-inner-3d-row-img-left amp-img,
+      .gallery-inner-3d-row-img-right amp-img {
+        transition: box-shadow 0.5s;
+        box-shadow: 0 30px 60px rgba(6, 7, 22, 0.15);
+      }
+      .gallery-inner-3d-row-img-left {
+        width: 80%;
+        left: -10%;
+        top: -10%;
+        transform: rotateX(-12deg) rotateY(20deg) rotate(2deg);
+      }
+      .gallery-inner-3d-row-img-center {
+        width: 90%;
+        left: 3%;
+        top: 88%;
+        z-index: 1;
+        transform: translateZ(120px) rotateX(-6deg) rotateY(-1deg);
+      }
+      .gallery-inner-3d-row-img-right {
+        width: 65%;
+        right: -10%;
+        top: 35%;
+        transform: translateZ(60px) rotateY(-40deg);
+      }
+      @media (min-width: 52.06rem) {
+        .gallery-inner-3d-row-img-left {
+          width: 40%;
+          left: -20%;
+          top: -18%;
+        }
+        .gallery-inner-3d-row-img-center {
+          width: 40%;
+          left: 5%;
+          top: 10%;
+        }
+        .gallery-inner-3d-row-img-right {
+          width: 30%;
+          right: 3%;
+          top: -25%;
+        }
+      }
+      .gallery-inner-3d-row-img-center:hover,
+      .gallery-inner-3d-row-img-left:hover,
+      .gallery-inner-3d-row-img-right:hover {
+        transition: transform 0.25s, box-shadow 0.25s;
+      }
+      .gallery-inner-3d-row-img-center:hover,
+      .gallery-inner-3d-row-img-left:hover,
+      .gallery-inner-3d-row-img-right:hover {
+        transform: translateZ(200px);
+      }
+      .gallery-inner-3d-row-img-center:hover amp-img,
+      .gallery-inner-3d-row-img-left:hover amp-img,
+      .gallery-inner-3d-row-img-right:hover amp-img {
+        transition: box-shadow 0.25s;
+        box-shadow: 0 30px 80px rgba(6, 7, 22, 0.15);
+      }
+      @media (min-width: 52.06rem) {
+        .gallery-inner-img-right {
+          margin-left: -5.625rem;
+        }
+      }
+      .gallery-inner-img-right-small {
+        margin-top: -3.75rem;
+        float: right;
+      }
+      @media (min-width: 40.06rem) {
+        .gallery-inner-img-right-small {
+          margin-top: 0;
+        }
+      }
+      .gallery-recommended-image img {
+        -o-object-fit: cover;
+        object-fit: cover;
+      }
+      .gallery-related-section-items li:first-child .gallery-recommended-image {
+        transform: matrix3d(
+          1.534047,
+          0.12295,
+          0,
+          0.001049,
+          0.081503,
+          1.335949,
+          0,
+          0.000489,
+          0,
+          0,
+          1,
+          0,
+          -49.863192,
+          -29.415962,
+          0,
+          1
+        );
+        box-shadow: 1vh 6vh 5vh rgba(6, 7, 22, 0.15);
+      }
+      .gallery-related-section-items
+        li:nth-child(2)
+        .gallery-recommended-image {
+        transform: matrix3d(
+          1.104404,
+          -0.050629,
+          0,
+          0.000115,
+          0.223984,
+          1.35379,
+          0,
+          0.000809,
+          0,
+          0,
+          1,
+          0,
+          -24.574335,
+          -22.172093,
+          0,
+          1
+        );
+        transform-origin: 0 0;
+        box-shadow: 0.5vh 3vh 4vh rgba(6, 7, 22, 0.15);
+      }
+      .gallery-related-section-items
+        li:nth-child(3)
+        .gallery-recommended-image {
+        transform: matrix3d(
+          0.819634,
+          -0.109733,
+          0,
+          -0.000154,
+          -0.11382,
+          0.81154,
+          0,
+          -0.000399,
+          0,
+          0,
+          1,
+          0,
+          33.10833,
+          33.633254,
+          0,
+          1
+        );
+        transform-origin: 0 0;
+        box-shadow: 1.5vh 4vh 5vh rgba(6, 7, 22, 0.15);
+      }
+      .gallery-recommended-image {
+        background: #eee;
+        transform-origin: 0 0;
+        margin-bottom: 1.5rem;
+        transition: box-shadow 0.2s ease-in-out;
+      }
+      .ampstart-image-with-caption {
+        cursor: pointer;
+        transition: all 0.2s ease-in-out;
+        
+      }
+
+      .ampstart-image-with-caption .xen { 
+      width: calc(0.46 * 100vw + 9.375 * 1.025rem);
+  max-width: 80rem;
+  left: -20%;
+}
+
+      .gallery-related-section-items li:hover .ampstart-image-with-caption {
+        transform: translateY(-0.5vh) scale(1.05);
+      }
+      .gallery-related-section-items li:hover .gallery-recommended-image {
+        box-shadow: 1.5vh 7vh 6vh rgba(6, 7, 22, 0.15);
+      }
+      @media (max-height: 40rem) {
+        .v-xs-hide {
+          display: none;
+        }
+      }
+      @media (min-height: 40.06rem) and (max-height: 52rem) {
+        .v-sm-hide {
+          display: none;
+        }
+      }
+      @media (min-height: 52.06rem) and (max-height: 64rem) {
+        .v-md-hide {
+          display: none;
+        }
+      }
+      @media (min-height: 64.06rem) {
+        .v-lg-hide {
+          display: none;
+        }
+      }
+      @media (-ms-high-contrast: active), (-ms-high-contrast: none) {
+        .gallery-base-invert {
+          color: inherit;
+          mix-blend-mode: normal;
+        }
+      }
+      .ampstart-btn {
+        display: -ms-inline-flexbox;
+        display: inline-flex;
+        height: 3.6rem;
+        padding: 1.875rem;
+        font-size: 1.1rem;
+        letter-spacing: 0.02em;
+        font-weight: 600;
+        border: 1px solid #3f4ae6;
+        color: #fff;
+        transition: transform 0.1s, box-shadow 0.1s;
+        box-shadow: 0 0.3rem 1rem rgba(6, 7, 22, 0.1);
+      }
+      button.ampstart-btn {
+        line-height: 0;
+      }
+      .ampstart-btn:hover {
+        transition: transform 0.25s, box-shadow 0.25s;
+        transform: translate3d(0, -0.25rem, 0) scale(1.05);
+        box-shadow: 0 1rem 2rem rgba(6, 7, 22, 0.2);
+      }
+      .ampstart-btn:active {
+        transition: transform 0.1s, box-shadow 0.1s;
+        transform: translate3d(0, -0.125rem, 0) scale(1.025);
+        box-shadow: 0 0.5rem 1rem rgba(6, 7, 22, 0.2);
+      }
+     
+      .gallery-component-hero-carousel,
+      .gallery-component-hero-content {
+        margin-top: calc(0.055 * 100vmin + 7.9375 * 1rem);
+      }
+      @media (min-width: 64.06rem) and (min-height: 64.06rem) {
+        .gallery-component-hero-carousel,
+        .gallery-component-hero-content {
+          margin-top: calc(0.055 * 64 * 1rem + 7.9375 * 1rem);
+        }
+      }
+      .gallery-component-hero-content {
+        height: 0;
+      }
+      .gallery-component-hero-heading {
+        line-height: 1.2;
+        margin-top: 2.5rem;
+        font-size: 8.75rem;
+        letter-spacing: -0.05rem;
+        text-transform: uppercase;
+        line-height: 100%;
+        margin-bottom: 1.25rem;
+        font-weight:800;
+        line-height: 80%;
+      }
+
+      @media (max-width: 767px) {
+        .gallery-component-hero-heading {
+    font-size: 2.375rem;
+    line-height: 88%;
+  }
+}
+
+
+
+
+      .gallery-component-hero-action {
+        margin-top: 13rem;
+      }
+      .gallery-component-hero-carousel {
+        margin-bottom: 1rem;
+      }
+      .gallery-component-hero-carousel .amp-scrollable-carousel-slide img {
+        -o-object-fit: cover;
+        object-fit: cover;
+      }
+      .gallery-component-hero-carousel .amp-carousel-button {
+        background-color: #fff;
+        box-shadow: -10px 0 20px rgba(0, 0, 0, 0.12);
+        border-radius: 0;
+        width: 50px;
+        height: 89px;
+        cursor: pointer;
+        -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+      }
+      .gallery-component-hero-carousel .amp-carousel-button:hover {
+        background-color: #ff0;
+      }
+      .gallery-component-hero-carousel .amp-carousel-button:focus {
+        outline: none;
+      }
+      .gallery-component-hero-carousel .amp-carousel-button-next {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M21.6 14.3 5.5 31h6.4l14.6-15L11.9 1H5.5l16.1 16.7v-3.4z'%3E%3C/path%3E%3C/svg%3E");
+        
+        right: 0;
+      }
+      .gallery-component-hero-carousel .amp-carousel-button-prev {
+        left: 0;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M10.4 14.3 26.5 31h-6.4L5.5 16 20.1 1h6.4L10.4 17.7v-3.4z'%3E%3C/path%3E%3C/svg%3E");
+      }
+      @media (max-width: 40rem) {
+        .gallery-component-hero-carousel .amp-carousel-button {
+          width: 40px;
+          height: 55px;
+        }
+      }
+      .gallery-component-hero-carousel .amp-scrollable-carousel-slide {
+        margin-left: 1.5rem;
+      }
+      .gallery-component-hero-carousel
+        .amp-scrollable-carousel-slide:first-child {
+        margin-left: 1.2rem;
+      }
+      .gallery-component-hero-carousel
+        .amp-scrollable-carousel-slide:last-child {
+        margin-right: 2rem;
+      }
+      .gallery-component-hero-carousel
+        .amp-scrollable-carousel-slide:first-child {
+        background: #d8aec3;
+      }
+      .gallery-component-hero-carousel
+        .amp-scrollable-carousel-slide:nth-child(2) {
+        background: #bfdae4;
+      }
+      .gallery-component-hero-carousel
+        .amp-scrollable-carousel-slide:nth-child(3) {
+        background: #fefa4a;
+      }
+      .gallery-component-hero-carousel
+        .amp-scrollable-carousel-slide:nth-child(4) {
+        background: #c9e6f9;
+      }
+      .gallery-component-hero-carousel
+        .amp-scrollable-carousel-slide:nth-child(5) {
+        background: #e6e8e7;
+      }
+      .gallery-component-hero-carousel
+        .amp-scrollable-carousel-slide:nth-child(6) {
+        background: #f6baca;
+      }
+      .gallery-component-map .gallery-component-map-details {
+        margin-bottom: -11.5rem;
+        position: relative;
+        z-index: 1;
+      }
+      .gallery-component-map .gallery-component-map-heading {
+        width: 15rem;
+        margin-bottom: 3rem;
+      }
+      .gallery-component-map .gallery-component-button {
+        margin-left: calc(3.5vw + 1rem);
+      }
+      @media (min-width: 64.06rem) {
+        .gallery-component-map-button {
+          margin-left: 2.5rem;
+        }
+      }
+      .gallery-component-map-frame {
+        margin-top: 7.5rem;
+        -webkit-mask-image: linear-gradient(
+          180deg,
+          transparent 10%,
+          #000 8.75rem
+        );
+        mask-image: linear-gradient(180deg, transparent 10%, #000 8.75rem);
+        position: relative;
+        z-index: 0;
+      }
+      
+      .gallery-sidebar {
+        padding-top: 0;
+        width: 23.4375rem;
+        padding-right: 0;
+        box-sizing: content-box;
+      }
+      .gallery-sidebar-close-button,
+      .gallery-sidebar a {
+        -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+        text-decoration: none;
+        padding-left: 2.5rem;
+      }
+      .gallery-sidebar[side] {
+        background: #fff;
+        transition: transform 0.3s cubic-bezier(0, 0, 0.21, 1), box-shadow 0.3s;
+      }
+      .gallery-sidebar[open] {
+        box-shadow: 0 0 2rem rgba(6, 7, 22, 0.15);
+      }
+      @media (min-width: 40.06rem) and (min-height: 40.06rem) {
+        .gallery-sidebar-content {
+          padding: 1.875rem;
+          padding-right: 0;
+        }
+      }
+      .ampstart-sidebar-header {
+        font-weight: 300;
+        margin: 2rem 0 calc(1.25rem * 0.925);
+      }
+      .ampstart-navbar-trigger {
+        -ms-flex: none;
+        flex: none;
+        
+        cursor: pointer;
+        line-height: 1;
+      }
+      .ampstart-headerbar .ampstart-navbar-trigger {
+        padding: 0;
+       
+      }
+
+
+
+/**header--xen**/
+.ampstart-headerbar {
+    border-top: solid 3px black;
+    border-bottom: solid 3px black;
+  padding-top: 0.20rem;
+  padding-bottom: 0.20rem;
+  z-index: 1000;
+  position: relative;
+}
+
+
+.logo_wrapper {
+     justify-content: center;
+     align-items: center;
+     position: relative;
+     flex-grow: 1;
+     margin: 0;
+     display: inline-flex;
+     align-items: center;"
+    }
+
+    @media (max-width: 991px) {
+  .logo_wrapper {
+    height:2rem;
+  }
+}
+
+@media (min-width: 992px) {
+    .logo_wrapper {
+    height: 6rem;
+  }
+}
+
+@media screen and (max-width: 767px) {
+    .logo_wrapper {
+    height: 2rem;
+  }
+}
+
+/**header--xen--end**/
+
+
+      .gallery-sidebar .ampstart-navbar-trigger {
+        height: 2.35rem;
+        line-height: calc(2.35rem * 1.066666667);
+        overflow: hidden;
+        padding: 0 0.625rem;
+        margin-top: calc(2.35rem / -2 + 1.25rem / 2);
+      }
+      .ampstart-navbar-trigger:active,
+      .ampstart-navbar-trigger:focus,
+      .gallery-sidebar .ampstart-navbar-trigger {
+       
+        align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  display: flex;
+        
+      }
+      .gallery-sidebar-close-button:hover {
+        background-color: #eee;
+      }
+      .gallery-sidebar .ampstart-navbar-trigger:active,
+      .gallery-sidebar .ampstart-navbar-trigger:focus {
+        outline: none;
+        
+      }
+      .gallery-sidebar-close-button svg {
+        display: block;
+        width: 1.125rem;
+        height: 1.125rem;
+      }
+      .ampstart-sidebar-nav-title {
+        position: absolute;
+        top: 2rem;
+        margin-left: 2.875rem;
+        text-transform: none;
+        color: #000;
+        font-weight: 100;
+      }
+      .ampstart-sidebar-nav-title,
+      .gallery-sidebar-heading {
+        font-size: 0.84375rem;
+        line-height: 1.25rem;
+        letter-spacing: 0.05em;
+      }
+      .gallery-sidebar-heading {
+        margin: 0 0 0 1rem;
+      }
+      .gallery-sidebar-heading a {
+        text-decoration: none;
+        color: inherit;
+      }
+      @media (min-width: 40.06rem) and (min-height: 40.06rem) {
+        .gallery-sidebar-heading {
+          margin: 0 0 0 1.875rem;
+        }
+      }
+      .ampstart-sidebar-nav {
+        display: -ms-flexbox;
+        display: flex;
+        -ms-flex-direction: column;
+        flex-direction: column;
+        counter-reset: a -1;
+        margin: 1rem 0;
+        background: #fff;
+      }
+      .ampstart-nav-link {
+        -ms-flex: none;
+        flex: none;
+        display: -ms-flexbox;
+        display: flex;
+        -ms-flex-align: center;
+        align-items: center;
+        font-size: 1.375rem;
+        font-weight: 600;
+        text-transform: none;
+        -webkit-font-smoothing: antialiased;
+        line-height: 1.2;
+        letter-spacing: -0.03em;
+        text-decoration: none;
+        padding: 1.1rem 0;
+        white-space: nowrap;
+        position: relative;
+       
+      }
+      .ampstart-nav-item {
+        margin-left: -2.5rem;
+      }
+      .ampstart-nav-link:after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        right: 0;
+        transform: scaleX(0) translateZ(0);
+        transform-origin: left center;
+        transition: transform 0.24s ease-in-out;
+      }
+      .ampstart-nav-link:hover:after {
+        display: block;
+        content: '';
+           }
+    
+  
+
+
+
+
+      .gallery-sidebar-nav-item-text {
+        -ms-flex: auto;
+        flex: auto;
+        margin-right: 1rem;
+        font-size: 0.875rem;
+        border-bottom: solid 1px black;
+  font-weight: 600;
+  line-height: 125%;
+  letter-spacing: 0.42px;
+  text-transform: uppercase;
+  color: black;
+  justify-content: space-between;
+  width: 100%;
+  display: flex;
+  align-items: center;
+      }
+      .gallery-sidebar-nav-item-icon,
+      .gallery-sidebar-nav-item-text,
+      .gallery-sidebar-nav-item:before {
+        z-index: 1;
+      }
+      @media (min-width: 40.06rem) and (min-height: 40.06rem) {
+        .ampstart-nav-item .ampstart-nav-link:before,
+        .gallery-sidebar-nav-item-text {
+          margin-right: 1.875rem;
+        }
+      }
+      .gallery-sidebar-nav-item-image {
+        -ms-flex: none;
+        flex: none;
+        width: 3.125rem;
+        height: 3.125rem;
+        margin: -1rem 0;
+        border-radius: 50%;
+        z-index: 1;
+        transition: transform 0.1s, box-shadow 0.1s;
+        box-shadow: 0 0 0 rgba(6, 7, 22, 0.2);
+      }
+      .gallery-sidebar-nav-item-image,
+      .gallery-sidebar-nav-item-image img {
+        -o-object-fit: cover;
+        object-fit: cover;
+      }
+     
+      .gallery-sidebar-nav-item-icon {
+        -ms-flex: none;
+        flex: none;
+        width: 0.82em;
+        height: 0.82em;
+        margin-left: 0.6rem;
+        margin-right: 0.6rem;
+        color: #000;
+        margin-top: -2px;
+      }
+      .gallery-sidebar-nav-item-icon svg * {
+        stroke-width: 4.1px;
+      }
+      
+
+
+
+
+
+    </style>
+
+
+<style amp-custom="xen">
+
+/*** Video-header ***/
+.gallery-component-hero {
+
+background-image: url('https://hyperisland.com/hubfs/Content%20Developer.webp');
+        background-position: center center;
+        background-size: cover ;
+        background-repeat: no-repeat;
+        position: relative; border-bottom: min(0.82vw, 14px) solid #000;
+
+}
+
+
+
+.wrapper_video {
+  position: relative;
+  width: 100%;
+}
+
+.wrapper_video::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  content: '';
+  background: linear-gradient(transparent, transparent 30%, black);
+  z-index:10; 
+
+
+  
+  border-bottom: min(0.82vw, 14px) solid #000;
+}
+
+
+/*** Video-header--end ***/
+
+  .gallery-component-hero-subheading {
+        margin: 0;
+        font-size: 1.375rem;
+        font-size: 1rem;
+  font-weight: 700;
+  line-height: 125%;
+  text-transform: uppercase;
+       
+ 
+  position: relative;
+      }
+
+
+      @media (max-width: 40.06rem) {
+  .gallery-component-hero-subheading{
+    padding-left: 0;
+    line-height: 125%;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }}  
+
+
+  
+
+.navbar-logo {
+  padding-right: 1rem;
+     
+ 
+      }
+      .navbar-logo > amp-img {
+        width:75px;   z-index: 9;
+
+      }
+
+
+      @media (min-width: 40.06rem) {
+        .navbar-logo {
+  
+    padding-right: 2rem;
+      }
+      .navbar-logo > amp-img {
+      width:175px;  
+      }
+
+      }
+
+
+.tagline-header-xen {
+ 
+    line-height: 1.2;
+   
+    letter-spacing: -0.05rem;
+ 
+    font-weight: 400;
+    color: #fcb319;
+    left: calc(1rem + 36px + 0.65rem);
+  pointer-events: none;
+
+      font-size:2rem;
+
+}
+
+
+@media (min-width: 40.06rem) {
+  .tagline-header-xen {
+    font-size: 4.75rem;
+    
+      }
+    }
+
+  .carousel-heading-xen {
+    font-size: 2rem;
+    padding-left: 1rem;
+    position: relative;
+  
+
+  }
+
+
+  @media (min-width: 40.06rem) {
+    .carousel-heading-xen  {
+    font-size: 4.75rem;
+    left: calc(1rem + 36px + 0.65rem);
+    padding-left:0;
+      }
+    }
+
+
+  .ampstart-social-follow{margin:0 0 2rem;}
+
+
+
+
+/***Article***/
+
+  .title-article {
+    margin-bottom: 3.75rem;
+
+  }
+
+  @media (max-width: 40.06rem) {
+   
+      .title-article {
+    margin-bottom: 2.5rem;
+
+  }
+      }
+    
+
+  .ampstart-image-with-caption amp-img {
+    border: 6px solid #f5f6fd;
+}
+ 
+.list-article {
+  list-style-type: none;
+  margin-bottom: 1rem;
+  padding-left: 0;
+}
+
+.list-article li {
+  letter-spacing: -0.03em;
+
+  margin-bottom: 1rem;
+
+}
+
+@media (max-width: 40.06rem) {
+  .list-article li {
+ 
+    margin-bottom: 0.625rem;
+}
+    }
+
+.list-item {
+    display: flex;
+  column-gap: 0.625rem;
+}
+
+/*post-hero*/
+
+.post-hero {
+  background-color: #f3f0ed;
+  border-bottom: solid 3px black;
+}
+
+
+
+
+
+.post-hero .container {
+  column-gap: 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  min-height: 350px;
+  padding-right: 0;
+  /*max-inline-size: calc((12.5rem*7) + 2.5rem);*/
+}
+
+@media (max-width: 767px) {
+  .post-hero .container {
+    flex-direction: column;
+    height: 100%;
+    justify-content: flex-start;
+    max-height: 100%;
+    padding-left: 0;
+  }
+}
+
+.post-hero__content {
+  display: flex;
+  flex-basis: 40%;
+  flex-direction: column;
+  padding-bottom: 3.125rem;
+  padding-top: 3.125rem;
+  padding-right: 2.5rem;
+  padding-left: 2.5rem;
+  margin-left: 2.5rem;
+}
+
+@media (max-width: 767px) {
+  .post-hero__content {
+    flex-basis: 100%;
+    padding: 2.5rem 1.25rem;
+    margin-left: 0;
+  }
+}
+
+
+
+.post-hero__image {
+  flex-basis: 60%;
+  padding-left: 2.5rem;
+  margin-right: 2.5rem;
+}
+
+@media (max-width: 767px) {
+  .post-hero__image {
+
+  padding-left: 0;
+  margin-right: 0;
+}
+}
+
+.post-hero__image > amp-img {
+  height: 100%;
+
+  width: 100%;
+}
+
+
+.post-hero__image > amp-img > img {
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  width: 100%;
+}
+
+
+
+
+
+.post-hero__title {
+  margin-bottom: 3.125rem;
+  max-width: 28rem;
+}
+
+@media (max-width: 767px) {
+  .post-hero__title {
+    margin-bottom: 0;
+  }
+}
+
+.post-hero__title h1 {
+  font-weight: 800;
+  font-size: 3.625rem;
+  line-height: 100%;
+  text-transform: uppercase;
+}
+
+@media (max-width: 767px) {
+  .post-hero__title h1 {
+    font-size: 2.375rem;
+  }
+}
+
+
+.gallery-base-container {
+  margin-top:3.75rem;
+ } 
+
+
+ @media (max-width: 767px) {
+  .gallery-base-container  {
+    margin-top:2.5rem;
+  }
+}
+
+
+
+/*post-hero--end*/
+/***Article--end***/
+
+
+
+/***Accordion***/
+
+.accordion-menu{
+  margin-right: 1.875rem;
+}
+
+.accordion-menu > section {   
+       background-repeat: no-repeat;
+       background-position: right center;
+     }
+
+     .accordion-menu h2 {
+        
+        background: none;      
+ 
+      }
+
+
+.accordion-menu section[expanded] {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='25px' viewBox='0 0 24 24' width='25px' fill='%23000000'%3E%3Cpath d='M0 0h24v24H0V0z' fill='none'/%3E%3Cpath d='M12 8l-6 6 1.41 1.41L12 10.83l4.59 4.58L18 14l-6-6z'/%3E%3C/svg%3E%0A");
+      }
+
+      .accordion-menu section:not([expanded]) {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='25px' viewBox='0 0 24 24' width='25px' fill='%23000000'%3E%3Cpath d='M24 24H0V0h24v24z' fill='none' opacity='.87'/%3E%3Cpath d='M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6-1.41-1.41z'/%3E%3C/svg%3E%0A");
+       
+    
+    }
+
+
+.xen-accordion > section {
+       
+        
+        background: #f3f0ed;
+        border: solid black 3px;
+
+        background-repeat: no-repeat;
+        background-position: 0.3rem 1.5rem;
+      }
+
+      .xen-accordion h2 {
+        margin-left: 1rem;
+        padding: 2rem;
+        border: none;
+        background: none;
+        font-size: calc(1rem + .9vw);
+        font-size: 1rem;
+  text-transform: uppercase;
+  line-height: 110%;
+  font-weight: 600;
+  letter-spacing: 0.045rem;
+      }
+
+ 
+
+
+
+      .xen-accordion section[expanded] {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='40px' viewBox='0 0 24 24' width='40px' fill='%23000000'%3E%3Cpath d='M0 0h24v24H0V0z' fill='none'/%3E%3Cpath d='M12 8l-6 6 1.41 1.41L12 10.83l4.59 4.58L18 14l-6-6z'/%3E%3C/svg%3E%0A");
+      }
+
+      .xen-accordion section:not([expanded]) {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='40px' viewBox='0 0 24 24' width='40px' fill='%23000000'%3E%3Cpath d='M24 24H0V0h24v24z' fill='none' opacity='.87'/%3E%3Cpath d='M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6-1.41-1.41z'/%3E%3C/svg%3E%0A");
+        background-position: 0.3rem 1.5rem;
+        margin:1rem 0;
+    }
+
+
+    @media (max-width: 767px) {
+      .xen-accordion section[expanded] p {
+      padding-left: 0.5rem;
+  padding-right: 0.5rem;
+      
+      
+      }
+}
+
+@media (max-width: 767px) {
+      .xen-accordion section[expanded] ul {
+      padding-left: 0.5rem;
+  padding-right: 0.5rem;
+      
+      
+      }
+}
+
+
+    .xen-accordion ul {
+list-style: none;
+  padding-left: 3.5rem;
+  padding-right: 2.5rem;
+  margin-left: 0;
+}
+
+    amp-accordion .ampstart-image-with-caption {
+
+  background: white;
+
+}
+
+amp-accordion .ampstart-image-with-caption amp-img {
+  border: none;
+}
+
+
+
+/***Accordion--end***/
+
+
+
+
+amp-accordion p {
+  padding-left: 2.5rem;
+  padding-right: 2.5rem;
+ 
+}
+
+/***Carousel***/
+
+.carousel-wrapper.gallery-component-hero-carousel {
+  margin-top: 0;
+ 
+ 
+}
+
+
+@media (min-width: 64.06rem) {
+  .carousel-wrapper.gallery-component-hero-carousel {
+
+  margin-left: 1rem;
+ 
+}
+      }
+
+.carousel-wrapper .amp-carousel-button {
+  background-color: #fcb319;
+  box-shadow: -10px 0 20px rgba(0, 0, 0, 0.12);
+  border-radius: 0;
+  width: 35px;
+  height: 45px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  top: 40%;
+}
+
+
+/*** Carousel--end ***/
+
+
+
+/*** Footer ***/
+
+.footer {
+  padding: 4.5rem 0;
+  background-color: black;
+  color: white;
+  position: relative;
+}
+
+
+.footer__row {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .footer__row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 4rem;
+  }
+}
+
+
+.footer__column {
+  display: flex;
+
+}
+
+@media (min-width: 768px) {
+  .footer__column--menus {
+    max-width: calc(8.5rem * 3);
+    text-align: left;
+  }
+}
+
+@media (min-width: 768px) {
+  .footer__column {
+    row-gap: 2.5rem;
+    padding: 0;
+  }
+}
+
+.footer__column--menus {
+  width: 100%;
+  justify-content: space-around;
+ 
+}
+
+
+
+
+
+
+
+
+@media (max-width: 767px) {
+  .footer__column--contents {
+    max-width: 100%;
+  }
+}
+
+
+
+
+
+@media (min-width: 768px) {
+  .footer__column--contents {
+    align-items: start;
+    order: -1;
+  }
+}
+
+
+.footer-menu ul {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  row-gap: var(--space-20);
+}
+@media (min-width: 768px) {
+  .footer__column--menus {
+    text-align: left;
+  }
+}
+
+
+.footer-menu ul li {
+  list-style-type: none;
+  
+}
+
+footer a {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.footer__column--menus {
+  width: 100%;
+  justify-content: space-around;
+  
+}
+
+
+
+
+
+.footer__column--contents {
+  flex-direction: column;
+  flex-direction: column;
+  max-width: calc(12.5rem * 3);
+}
+
+
+
+.footer__divider {
+  display: block;
+  background-color: white;
+  width: 100%;
+  height: 1px;
+}
+
+@media (min-width: 768px) {
+  .footer__divider {
+    display: none;
+  }
+}
+
+/*** Cards-base-section ***/
+
+.cards-base-section {  
+
+padding-top: 100px;
+      padding-bottom: 100px;
+      padding-left: 40px ;
+      padding-right: 40px ; border-top: solid 0.188rem black; border-bottom: solid 0.188rem black;
+    }
+
+
+    @media (max-width: 768px) {
+        .cards-base-section {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+    }
+
+.card__body .h4 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  line-height: 110%;
+  font-weight: bold;
+}
+
+.card__body {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.25rem;
+}
+
+.card.card--textbox {
+ 
+  row-gap: 1.25rem;
+  padding: 2.188rem 1.563rem;
+  height: 100%;
+  justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+.grid {
+
+ display: grid;
+              grid-template-columns: repeat(2,1fr);
+              grid-column-gap: 20px;
+              grid-row-gap: 20px;
+}
+}  
+
+
+@media (max-width: 767px) {
+.grid__item:not(:last-child) {
+    margin-bottom: 0.625rem;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  border: solid 0.188rem black;
+  background-color: var(--color-white);
+}
+
+
+.richtext.h2 {
+  font-size: 3rem;
+  line-height: 100%;
+  font-weight: 400;
+  text-align: CENTER;
+}
+
+@media (max-width: 767px) {
+    .richtext.h2 {
+    font-size: 2.375rem;
+  }
+}
+
+/*** Cards-base-section--end ***/
+
+
+
+/*** img-right-section ***/
+
+.imgtext-section .flex.flex-wrap {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  padding-left: 40px;
+  padding-right: 40px;
+  column-gap: 8rem;
+}
+
+@media (max-width: 767px) {
+  .imgtext-section .flex.flex-wrap {
+    padding-top: 60px ;
+    padding-bottom: 60px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+.flex .text-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: LEFT;
+  margin-bottom: 20px;
+}
+
+
+
+
+.heading-container:first-child {
+    font-size: 40px;
+    font-weight: 700;
+  width: 100%;
+  word-wrap: break-word;
+  text-align: center;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+    .heading-container:first-child {
+   font-size: 1.875rem;
+}
+}
+
+
+.paragraph-container p {
+    text-align: center;
+  color: #999999;
+  line-height: 140%;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+    .paragraph-container p {
+font-size: 0.875rem;
+}
+}
+
+
+
+.text-container h6 {
+  font-size: 2.5rem;
+  line-height: 100%;
+  margin-bottom: 20px;
+  text-transform: none;
+  font-weight: 700;
+}
+
+.text-container div {
+    width: 100%;
+    word-wrap: break-word;
+}
+
+
+
+
+.dnd-row {
+  margin-top: 50px;
+}
+
+/*** img-right-section--end ***/
+
+/*** video-section ***/
+
+
+.video-section {  
+position: relative; padding-top: 100px;
+padding-bottom: 100px;
+padding-left: 40px ;
+padding-right: 40px ;
+border-top: solid 0.188rem black;
+}
+
+.section-video-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.section-video-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.section--cta-image {
+max-width: 53.75rem ;
+      margin-left: auto ;
+      margin-right: auto ;
+      flex-wrap: nowrap;
+      justify-content: space-between;
+      column-gap: 8rem;
+      display: flex; z-index: 5;
+      position: relative;
+    }
+
+
+
+    @media (max-width: 767px) {
+        .section--cta-image {
+
+      column-gap: 0;
+  
+    }
+}
+
+    .heading-container .h2, h2 {
+
+  font-size: 2.375rem;
+  font-weight: bold;
+  text-align: LEFT;
+  margin-bottom: 20px;
+}
+
+/*** video-section--end ***/
+/*** Footer--end ***/
+
+
+#sidebar {
+  height: calc(100vh - 120px);
+  background-color: #f3f0ed;
+}
+
+
+amp-sidebar {
+
+  max-width: 95vw;
+}
+
+</style>
+
+  </head>
+  <body>
+    <!-- Start Navbar -->
+    <header
+      class="ampstart-headerbar  flex justify-start items-center top-0 left-0 right-0 pl2 pr4"  style="background: black;">
+
+
+      <div
+        role="button"
+        aria-label="open sidebar"
+        on="tap:sidebar.toggle"
+        tabindex="0"
+        class="ampstart-navbar-trigger pr2"
+      >
+
+      <svg xmlns="http://www.w3.org/2000/svg" height="44px" viewBox="0 -960 960 960" width="44px" fill="black"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>       
+      
+
+    
+    
+    </div>
+
+    <div class="logo_wrapper ampstart-headerbar-fixed center m0 p0 flex justify-center nowrap  top-0  pt2 pr3" >
+     
+
+
+      <a class="logo" href="#">
+        
+      
+        <amp-img src="img/PBP LOGO FOOTER HORIZONTAL (WHITE).png" class="contain " style="    object-fit: contain;"   
+        width="172"
+        height="35"
+        layout="fixed" 
+        ></amp-img>
+      </a>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+    </header>
+
+    <!-- Start Sidebar -->
+    <amp-sidebar
+      id="sidebar"
+      class="ampstart-sidebar px3 gallery-sidebar"
+      layout="nodisplay"
+    >
+      <div class="flex justify-between items-center ampstart-sidebar-header">
+        <div
+          role="button"
+          aria-label="close sidebar"
+          on="tap:sidebar.toggle"
+          tabindex="0"
+          class="ampstart-navbar-trigger items-start"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="black"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg>
+       
+       
+        </div>
+
+        <div class="menu__logo" style="height: 80px;
+        margin-right: 1.875rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;">
+          
+           
+      
+            
+              <amp-img class="logo__img"    width="225px"
+              height="59px" style="  flex-basis: 0;
+              flex-grow: 1;
+            " src="img/logo_top.svg" alt="Hyper Island logo">
+             
+            </amp-img>
+    
+        
+        </div>
+
+
+
+
+      </div>
+      <nav class="ampstart-sidebar-nav ampstart-nav">
+        <ul class="list-reset m0 p0 ampstart-label">
+        
+         
+          <li class="ampstart-nav-item gallery-sidebar-nav-item">
+            <a class="ampstart-nav-link" href="./gallery-inner.amp.html"
+              ><div class="gallery-sidebar-nav-item-text">
+                Home
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="black"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg>
+                
+              </div>
+
+            </a>
+          </li>
+          <li class="ampstart-nav-item gallery-sidebar-nav-item">
+            <a class="ampstart-nav-link" href="./gallery-inner.amp.html">
+          
+             
+              <div class="gallery-sidebar-nav-item-text"  >
+                <p> Use Casses
+                  <span style="display:block; font-size: 0.75rem; text-transform: none;
+    font-weight: 400;"> Web story: Bass Scene 2024</span> 
+                
+                </p> 
+                 
+                  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="black"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg>
+                 
+                  
+                </div>
+          
+          </a>
+          </li>
+
+
+          <li class="ampstart-nav-item gallery-sidebar-nav-item">
+            <a class="ampstart-nav-link" href="./gallery-inner.amp.html"
+              ><div class="gallery-sidebar-nav-item-text">
+              Payback Project
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="black"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg>
+                
+              </div>
+             
+       
+          
+          </a>
+          </li>
+
+
+
+
+
+          <li class="ampstart-nav-item gallery-sidebar-nav-item">
+            <a class="ampstart-nav-link" href="./gallery-inner.amp.html"
+              ><div class="gallery-sidebar-nav-item-text">
+                Why we are best?
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="black"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg>
+                
+              </div>
+            
+ </a>
+          </li>
+          <li class="ampstart-nav-item gallery-sidebar-nav-item">
+            <a class="ampstart-nav-link" href="./gallery-inner.amp.html" 
+              >
+              <div class="gallery-sidebar-nav-item-text" >
+              <p>  Vision & Mission </p>
+
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="black"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg>
+                
+                
+              </div>
+             
+            
+            </a>
+          </li>
+
+
+          <li class="ampstart-nav-item gallery-sidebar-nav-item">
+            <a class="ampstart-nav-link" href="./gallery-inner.amp.html" >
+              <div class="gallery-sidebar-nav-item-text"  >
+              <p> Web Stories
+                <span style="display:block; font-size: 0.75rem; text-transform: none;
+  font-weight: 400;">Visual storytelling for the open web</span> 
+              
+              </p> 
+               
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="black"><path d="M504-480 320-664l56-56 240 240-240 240-56-56 184-184Z"/></svg>
+               
+                
+              </div>
+        
+           
+            
+            </a>
+
+           
+          </li>
+
+
+
+          <li class="ampstart-nav-item gallery-sidebar-nav-item">
+
+
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <amp-accordion expand-single-section  class="accordion-menu" style="padding-left: 2.5rem;">
+              <section>
+                <h2 style="font-weight: 600;
+                line-height: 125%;
+                letter-spacing: 0.42px;
+                text-transform: uppercase;
+                color: black; font-size: 0.875rem; border: none;"> Contacts
+                 
+                </h2>
+
+
+
+                <div> 
+                  Contact us and let us help you move towards reaching your goals.
+                 
+                  </div>
+                </section>
+
+                </amp-accordion>
+
+
+
+           
+          </li>
+          <li class="ampstart-nav-item gallery-sidebar-nav-item">
+            <a class="ampstart-nav-link" href="./gallery-inner.amp.html"
+              >
+             
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </amp-sidebar>
+    <!-- End Sidebar -->
+    <!-- End Navbar -->
+  
+ 
+   
+    <div class="gallery-component-tagline-xen right-0 left-0 top-0" style="display: flex; left: calc(1rem + 36px + 0.65rem);
+  pointer-events: none;
+  position: absolute; margin-top: 20px;justify-content: space-between;
+
+  z-index: 9;">
+      <div > 
+        </div>
+       
+
+   
+
+
+    </div>
+
+
+
+
+    <main id="content" class="gallery-base-content fit" role="main">
+
+      
+  
+
+  
+        <div class="post-hero">
+            <div class="container">
+              <div class="post-hero__content">
+           
+        
+                <div class="post-hero__info" style="display: flex;
+      align-items: center; column-gap: 0.625rem; margin-bottom: 0.313rem;">
+                  
+               
+                    <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#5f6368"><path d="M856-390 570-104q-12 12-27 18t-30 6q-15 0-30-6t-27-18L103-457q-11-11-17-25.5T80-513v-287q0-33 23.5-56.5T160-880h287q16 0 31 6.5t26 17.5l352 353q12 12 17.5 27t5.5 30q0 15-5.5 29.5T856-390ZM513-160l286-286-353-354H160v286l353 354ZM260-640q25 0 42.5-17.5T320-700q0-25-17.5-42.5T260-760q-25 0-42.5 17.5T200-700q0 25 17.5 42.5T260-640Zm220 160Z"/></svg>
+                  
+    
+                  <span class="icon material-symbols-outlined">Technology</span>
+                </div>
+        
+                <div class="post-hero__title">
+                  <h1>
+                    <span>Releases  </span></h1>
+                </div>
+        
+     
+              
+     
+            </div>
+    
+            <div class="post-hero__image">
+              <amp-img src="img/PBP042 Label.jpg" width="1241" height="576" data-hero  layout="responsive" alt=""></amp-img>
+            </div>
+          </div>
+        </div>
+
+
+    
+
+        <section class="imgtext-section" >
+       
+            <div class="flex flex-wrap " >
+        
+    
+
+
+
+                            
+
+
+
+
+
+
+
+              
+ 
+  </div>
+  
+  
+  
+
+  
+  
+        </section>
+
+                    <section class="imgtext-section" >
+       
+          <div class="flex flex-wrap " >
+      
+  
+            <div class="img-container col-12 md-col-4" style="margin-bottom: 20px; max-width: 400px;">
+
+       <amp-img src="img/PBP042 Label.jpg" 
+        width="803"
+        height="803"
+        layout="responsive"
+        ></amp-img>
+</div>
+
+
+
+<div class="text-container col-12 md-col-8"  style="align-items: flex-start;" >
+
+ <div>  
+    <h6 >
+      Latest Release:
+    </h6>
+    
+  <p>
+    
+
+  </p>
+
+
+
+  <h4>Superstye Deluxe Feat Mc Blenda, I Wanna E-yA</h4>
+
+
+
+  
+
+
+
+    <div class="dnd-row flex flex-between">
+
+      <div>. 
+       
+       <p>Superstyle Deluxe links with MC Blenda on The Payback Project for 'I Wanna Ey-A', a high-octane blend of party-starting bass and infectious vocal hooks. It's a perfect fusion of styles and artistry, with an introduction kicking off in spacious fashion, leading us towards a drop that is jam-packed with unpredictable synth movement and rhythmic abandon. The vocal aspect of this one also adds a whole different dimension that is sure to make this a must have for both 140 and garage DJ's across the country, with its USP being its alternative half-time approach and constant shifting themes
+
+
+       </p>
+
+<div class="dnd-row flex flex-between">
+                           <div class="dnd-column">
+                                       
+                          
+                           <div class="heading-container">
+                             
+                     
+                       <svg id="svg" fill="#000000" stroke="#000000" width="58px" height="58px" version="1.1" viewBox="144 144 512 512" xmlns="http://www.w3.org/2000/svg">
+    <g id="IconSvg_bgCarrier" stroke-width="0"></g>
+    <g id="IconSvg_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC"></g>
+     <g id="IconSvg_iconCarrier">
+      <g xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd">
+  <path d="m257.39 240.59h339.96c13.23 0 24.051 10.824 24.051 24.055v220.09c0 13.23-10.824 24.055-24.051 24.055h-339.96c-13.23 0-24.055-10.824-24.055-24.055v-220.09c0-13.23 10.824-24.055 24.055-24.055zm130.86 67.195 1.6953 133.97c0.011719 1.082 0.32422 2.0703 0.87109 2.8711 0.53516 0.78125 1.3398 1.4219 2.3633 1.8398 1.0625 0.43359 2.1016 0.54688 3.0234 0.35938 0.88281-0.17969 1.7773-0.68359 2.5898-1.4961l66.137-66.137c1-1 1.5-2.3203 1.5-3.6484s-0.5-2.6523-1.5-3.6484l-67.832-67.832c-0.79297-0.79297-1.707-1.293-2.6445-1.4727-0.98047-0.19141-2.0273-0.085938-3.0273 0.33594-1 0.42187-1.8008 1.0938-2.3477 1.9258s-0.83984 1.8438-0.82812 2.9375z"></path>
+  <path d="m566.66 516.7v18.656c0 13.23-10.824 24.055-24.055 24.055h-339.96c-13.23 0-24.055-10.824-24.055-24.055v-220.09c0-13.23 10.824-24.055 24.055-24.055h22.781v193.53c0 17.594 14.367 31.961 31.961 31.961z"></path>
+ </g>
+
+      </g>
+      </svg>
+                           </div>
+                           
+                    
+                           
+                           <div class="paragraph-container">
+
+                                 <a class="link link--l2" href="https://hyperisland.com/en/programs/diploma-programs?hsLang=en">
+                             <strong>  Spotify Playlist </strong>
+                         
+                          </a>
+                           
+                          <p>
+                        
+                            UKG &amp; UKBass sounds</p>
+                           </div>
+                             </div>
+                   
+
+
+       
+                   
+                             <div class="dnd-column">
+                                       
+                          
+                               <div class="heading-container">
+                                 
+                                <!--?xml version="1.0" encoding="UTF-8"?-->
+    <!-- The Best Svg Icon site in the world: iconSvg.co, Visit us! https://iconsvg.co -->
+    <svg id="svg" fill="#000000" stroke="#000000" width="58px" height="58px" version="1.1" viewBox="144 144 512 512" xmlns="http://www.w3.org/2000/svg">
+    <g id="IconSvg_bgCarrier" stroke-width="0"></g>
+    <g id="IconSvg_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC"></g>
+     <g id="IconSvg_iconCarrier">
+      <path xmlns="http://www.w3.org/2000/svg" d="m483.27 169.04c-4.3125 0.13672-8.4766 1.5977-11.93 4.1836l-134.32 100.86v251.86l134.32 100.7c13.816 10.402 33.582 0.56641 33.617-16.73v-419.8c0.054688-11.902-9.7891-21.465-21.688-21.074zm-251.17 126c-34.523 0-63.098 28.367-63.098 62.895v84.008c0 34.523 28.574 63.059 63.098 63.059h62.938v-209.96zm335.79 0c-5.6484-0.12891-11.113 2.0273-15.152 5.9766-4.0391 3.9531-6.3164 9.3633-6.3164 15.016 0 5.6484 2.2773 11.062 6.3164 15.012 4.0391 3.9492 9.5039 6.1055 15.152 5.9805h41.984c5.6484 0.125 11.109-2.0312 15.148-5.9805 4.043-3.9492 6.3203-9.3633 6.3203-15.012 0-5.6523-2.2773-11.062-6.3203-15.016-4.0391-3.9492-9.5-6.1055-15.148-5.9766zm-2.0078 83.969c-7.5078 0.35938-14.254 4.6953-17.695 11.375-3.4453 6.6797-3.0625 14.691 1.0039 21.012 4.0625 6.3242 11.191 9.9961 18.699 9.6367h41.984c7.5078 0 14.441-4.0039 18.195-10.508 3.7539-6.5 3.7539-14.508 0-21.012-3.7539-6.5-10.688-10.504-18.195-10.504h-41.984c-0.66797-0.035156-1.3398-0.035156-2.0078 0zm0 84.008c-7.3789 0.51953-13.941 4.8828-17.281 11.48-3.3359 6.6016-2.9609 14.473 0.99219 20.723 3.9531 6.2539 10.902 9.9688 18.297 9.7812h41.984c5.6484 0.125 11.109-2.0273 15.148-5.9805 4.043-3.9492 6.3203-9.3594 6.3203-15.012 0-5.6523-2.2773-11.062-6.3203-15.012-4.0391-3.9531-9.5-6.1055-15.148-5.9805h-41.984c-0.66797-0.03125-1.3398-0.03125-2.0078 0z" fill-rule="evenodd"></path>
+
+      </g>
+      </svg>
+                                 
+                               </div>
+                               
+                        
+                               
+                               <div class="paragraph-container">
+                               
+                              <a class="link link--l2" href="https://hyperisland.com/en/programs/diploma-programs?hsLang=en">
+                             <strong>  DEMOS</strong>
+                       
+                          </a>
+
+                               <p>
+                        
+                            Send Us Your Demo </p>
+                               </div>
+                                 </div>
+                   
+                   
+                                 <div class="dnd-column">
+                                       
+                          
+                                   <div class="heading-container">
+
+                                   
+                                    <!--?xml version="1.0" encoding="UTF-8"?-->
+    <!-- The Best Svg Icon site in the world: iconSvg.co, Visit us! https://iconsvg.co -->
+    <svg id="svg" fill="#000000" stroke="#000000" width="58px" height="58px" version="1.1" viewBox="144 144 512 512" xmlns="http://www.w3.org/2000/svg">
+    <g id="IconSvg_bgCarrier" stroke-width="0"></g>
+    <g id="IconSvg_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC"></g>
+     <g id="IconSvg_iconCarrier">
+      <g xmlns="http://www.w3.org/2000/svg">
+  <path d="m578.38 298.77c-27.867-28.027-64.551-42.039-101.23-42.039v24.246c32.59-0.47266 64.551 13.227 86.434 38.574 2.9922 3.4648 2.5195 8.6602-0.78906 11.652-1.5742 1.418-3.4648 2.0469-5.3516 2.0469-2.3633 0-4.5664-0.94531-6.2969-2.832-18.734-21.727-45.973-33.379-73.84-32.746v21.727c20.941-0.47266 41.562 7.8711 56.047 23.93 2.9922 3.4648 2.832 8.6602-0.62891 11.652-1.5742 1.418-3.6211 2.2031-5.5117 2.2031-2.2031 0-4.5664-0.94531-6.1406-2.6758-11.336-12.438-27.395-18.895-43.77-18.422v36.684c7.0859 0 14.168 2.6758 19.523 8.0312 10.707 10.707 10.707 28.184 0 38.887-5.3516 5.3516-12.438 8.0312-19.523 8.0312v115.72c36.684 0 73.367-14.012 101.23-42.035 55.895-56.059 55.895-146.74-0.15234-202.63z"></path>
+  <path d="m427.55 234.69h-170.82c-2.9922 0-5.5117 2.5195-5.5117 5.5117v319.61c0 2.9922 2.5195 5.5117 5.5117 5.5117h170.82c12.121 0 22.043-9.918 22.043-22.043v-286.55c0-12.121-9.9219-22.039-22.043-22.039zm-17.633 139.65c0 5.3516-4.4102 9.7617-9.7617 9.7617h-29.441c-5.3516 0-9.7617 4.4102-9.7617 9.7617v41.406c0 10.863-8.8164 19.68-19.68 19.68h-19.68c-10.863 0-19.68-8.8164-19.68-19.68s8.8164-19.523 19.68-19.523h18.422v-61.086c0-5.3516 4.4102-9.7617 9.7617-9.7617h50.383c5.3516 0 9.7617 4.4102 9.7617 9.7617zm-191.76-139.65h-27.555c-6.1406 0-11.02 4.8789-11.02 11.02v308.58c0 6.1406 4.8789 11.02 11.02 11.02h27.551c2.9922 0 5.5117-2.5195 5.5117-5.5117v-319.6c0-2.9922-2.5195-5.5078-5.5078-5.5078z"></path>
+ </g>
+
+      </g>
+      </svg>
+                                   </div>
+                                   
+                            
+                                   
+                                   <div class="paragraph-container">
+                                   
+                              <a class="link link--l2" href="https://hyperisland.com/en/programs/diploma-programs?hsLang=en">
+                             <strong>  Buy Music </strong>
+                         
+                          </a>
+
+                                <p>
+                        
+                            Direct on Bandcamp</p>
+                                   </div>
+                                 
+                                     </div>
+                   
+                        
+                   
+                   
+                                 <div class="dnd-column">
+                                       
+                          
+                                   <div class="heading-container">
+
+                                   
+                                    <!--?xml version="1.0" encoding="UTF-8"?-->
+    <!-- The Best Svg Icon site in the world: iconSvg.co, Visit us! https://iconsvg.co -->
+    <svg id="svg" fill="#000000" stroke="#000000" width="58px" height="58px" version="1.1" viewBox="144 144 512 512" xmlns="http://www.w3.org/2000/svg">
+    <g id="IconSvg_bgCarrier" stroke-width="0"></g>
+    <g id="IconSvg_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC"></g>
+     <g id="IconSvg_iconCarrier">
+      <g xmlns="http://www.w3.org/2000/svg">
+  <path d="m578.38 298.77c-27.867-28.027-64.551-42.039-101.23-42.039v24.246c32.59-0.47266 64.551 13.227 86.434 38.574 2.9922 3.4648 2.5195 8.6602-0.78906 11.652-1.5742 1.418-3.4648 2.0469-5.3516 2.0469-2.3633 0-4.5664-0.94531-6.2969-2.832-18.734-21.727-45.973-33.379-73.84-32.746v21.727c20.941-0.47266 41.562 7.8711 56.047 23.93 2.9922 3.4648 2.832 8.6602-0.62891 11.652-1.5742 1.418-3.6211 2.2031-5.5117 2.2031-2.2031 0-4.5664-0.94531-6.1406-2.6758-11.336-12.438-27.395-18.895-43.77-18.422v36.684c7.0859 0 14.168 2.6758 19.523 8.0312 10.707 10.707 10.707 28.184 0 38.887-5.3516 5.3516-12.438 8.0312-19.523 8.0312v115.72c36.684 0 73.367-14.012 101.23-42.035 55.895-56.059 55.895-146.74-0.15234-202.63z"></path>
+  <path d="m427.55 234.69h-170.82c-2.9922 0-5.5117 2.5195-5.5117 5.5117v319.61c0 2.9922 2.5195 5.5117 5.5117 5.5117h170.82c12.121 0 22.043-9.918 22.043-22.043v-286.55c0-12.121-9.9219-22.039-22.043-22.039zm-17.633 139.65c0 5.3516-4.4102 9.7617-9.7617 9.7617h-29.441c-5.3516 0-9.7617 4.4102-9.7617 9.7617v41.406c0 10.863-8.8164 19.68-19.68 19.68h-19.68c-10.863 0-19.68-8.8164-19.68-19.68s8.8164-19.523 19.68-19.523h18.422v-61.086c0-5.3516 4.4102-9.7617 9.7617-9.7617h50.383c5.3516 0 9.7617 4.4102 9.7617 9.7617zm-191.76-139.65h-27.555c-6.1406 0-11.02 4.8789-11.02 11.02v308.58c0 6.1406 4.8789 11.02 11.02 11.02h27.551c2.9922 0 5.5117-2.5195 5.5117-5.5117v-319.6c0-2.9922-2.5195-5.5078-5.5078-5.5078z"></path>
+ </g>
+
+      </g>
+      </svg>
+                                   </div>
+                                   
+                            
+                                   
+                                   <div class="paragraph-container">
+                                   
+                              <a class="link link--l2" href="https://hyperisland.com/en/programs/diploma-programs?hsLang=en">
+                             <strong>  Buy Music </strong>
+                         
+                          </a>
+
+                                <p>
+                        
+                            Direct on Bandcamp</p>
+                                   </div>
+                                 
+                                     </div>
+                   
+                   
+                                   </div>
+</div>
+       
+
+       
+                </div>
+
+        </div>
+
+</div>
+         
+
+
+      </section>  
+      
+
+      <section class="cards-base-section" >
+
+
+     
+            <div class="width-wrapper" style="max-width: 53.75rem;
+            margin-left: auto ;
+            margin-right: auto;">
+            
+
+  
+          
+          
+            
+            <!-- 
+            
+              <div class="section-video-background">
+                <div class="section-video-wrapper">
+                  <video playsinline="" autoplay="" muted="" loop="">
+                    <source src="https://knowledge.hyperisland.com/hubfs/homepage%20background_lgow.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </div>
+            
+             -->
+            
+            
+                <div class="section-overlay"></div>
+            
+  
+            
+            
+            <div class="heading-container" style="display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: CENTER;
+            margin-bottom: 30px;">
+              
+                <div class="richtext h2" >
+                  Our Solution
+                </div>
+              
+            </div>
+            
+ 
+            
+        
+            
+            <div class="row-fluid-wrapper row-depth-1 row-number-13 home_page-row-4-padding dnd-section section section--video home_page-row-4-max-width-section-centering section--max-width-860 section--border-top">
+                <div class="row-fluid ">
+                <div class="span12 widget-span widget-type-cell dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+                
+                <div class="row-fluid-wrapper row-depth-1 row-number-14 dnd-row">
+                <div class="row-fluid ">
+                <div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+                <div id="hs_cos_wrapper_module_17013489398617" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                <div class="section-boxed-width-module_17013489398617"></div>
+                
+                
+                
+                
+                
+                
+                <div class="section-borders-module_17013489398617"></div>
+                
+                
+                </div>
+                
+                </div><!--end widget-span -->
+                </div><!--end row-->
+                </div><!--end row-wrapper -->
+                
+                <div class="row-fluid-wrapper row-depth-1 row-number-15 dnd-row">
+                <div class="row-fluid ">
+                <div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+                <div id="hs_cos_wrapper_module_17013489398618" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+                
+                <div class="heading-container">
+                  
+                    
+                      <h2 class="h2">
+                        In Between 2023 Wrap-up
+                      </h2>
+                    
+                  
+                </div></div>
+                
+                </div><!--end widget-span -->
+                </div><!--end row-->
+                </div><!--end row-wrapper -->
+                
+                <div class="row-fluid-wrapper row-depth-1 row-number-16 dnd-row">
+                <div class="row-fluid ">
+                <div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+                <div id="hs_cos_wrapper_widget_1701424099502" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+                
+                
+                <div class="paragraph-container">
+                  <div class="richtext paragraph paragraph--p2">
+                    <h1>
+                      The Payback Project 
+                      
+                      Thank You: Everyone Who Engaged</h1>
+                <p><br>
+                  
+                  
+                  At The Payback Project, our mission is to create a powerful impact through music, blending our passion for dance music with a commitment to social change. Established in the early 2000s and revitalized in 2023, we have a proud history of delivering chart-topping hits while staying true to our core belief: that success in the music industry can and should pay it forward.
+
+                  We are dedicated to using our platform, profits, and expertise to support social enterprises, uplift communities, and improve lives. Through our fresh roster of artists, we aim to inspire and create positive change, proving that music can be a force for good in the world." 
+               
+                  <p>&nbsp;</p>
+                <h1><span style="text-decoration: underline;"><span style="color: #ff7300; text-decoration: underline;"><strong><a href="https://hello.hyperisland.com/navigating-the-in-between-notes-reflections?hsLang=en" rel="noopener" target="_blank" style="color: #ff7300; text-decoration: underline;">Read: Notes &amp; Reflection from a Community Director</a></strong></span></span></h1>
+                  </div>
+                </div></div>
+                
+                </div><!--end widget-span -->
+                </div><!--end row-->
+                </div><!--end row-wrapper -->
+                
+                <div class="row-fluid-wrapper row-depth-1 row-number-17 dnd-row">
+                <div class="row-fluid ">
+                <div class="span12 widget-span widget-type-custom_widget module_17013489398619-hidden dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+                <div id="hs_cos_wrapper_module_17013489398619" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+                
+                
+                <div class="video-container">
+                
+                  
+                    
+                      <div class="oembed_container oembed_container--full-size" id="oembed_container-module_17013489398619">
+                
+                        
+                
+                        
+                        
+                        
+                
+                        
+                          <div class="iframe_wrapper" data-embed-response-html="<iframe width=&quot;200&quot; height=&quot;113&quot; src=&quot;https://www.youtube.com/embed/7iSv12RAvyU?feature=oembed&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; allowfullscreen title=&quot;Let&amp;#39;s hear from the part-time Masters team in Singapore&quot;></iframe>" data-embed-response-width="200" data-embed-response-height="113" data-embed-url="https://www.youtube.com/watch?v=7iSv12RAvyU">
+                          <iframe width="200" height="113" src="https://www.youtube.com/embed/7iSv12RAvyU?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" title="undefined" class="oembed_container_iframe"></iframe></div>
+                        
+                
+                      </div>
+                    
+                  
+                
+                </div></div>
+                
+                </div><!--end widget-span -->
+                </div><!--end row-->
+                </div><!--end row-wrapper -->
+                
+                </div><!--end widget-span -->
+                </div><!--end row-->
+                </div>
+         
+        
+   
+      </section>
+
+
+
+      <section class="imgtext-section" >
+       
+          <div class="flex flex-wrap " >
+      
+  
+<div class="img-container col-12 md-col-4">
+    <amp-img src="img/PBP042 Label.jpg" layout="responsive" width="250" height="250" alt="BBC "></amp-img>
+</div>
+
+
+
+<div class="text-container col-12 md-col-6"  style="margin-top: 20px;">
+
+ <div>  
+    <h6 >
+     Latest Release
+    </h6>
+    
+  <p>
+    
+
+  </p>
+    <p >
+      Many famous brands are using and experiemnting with this new format at the moment: Washington Post, BBS, CNN, Mashable, People, Guardian.
+
+  
+    </p>
+
+    <p >
+      It is not a coincidence that the first adapters of web stories are big media companies. Web stories can revolutionize the way news and journalism can be presented online.
+
+    </p>
+
+
+
+
+        </div>
+
+</div>
+         
+
+
+      </section>
+
+
+
+
+
+
+
+
+
+      
+
+
+
+
+
+<section  class="video-section" >
+
+
+<div class="section-video-background" >
+
+    
+
+  <div class="section-video-wrapper" >
+
+    
+  
+    <video playsinline="" autoplay="" muted="" loop="" style="object-fit: cover;
+height: 100%;
+width: 100%;
+position: absolute;
+top: 0;
+left: 0;">
+  <source src="vids/pink-bg.mp4" type="video/mp4">  Your browser does not support the video tag.
+</video>
+  </div>
+</div>
+
+
+
+
+
+      <div class=" section--cta-image " >
+       
+         
+        
+    
+      
+        
+        
+
+        <div class="left-container"> 
+        
+        <div class="heading-container" >
+          
+            
+              <h2 class="h2">
+                Got questions?
+              </h2>
+            
+          
+        </div>
+        
+
+     
+        
+        <div class="paragraph-container flex"  style="align-items: center;
+        justify-content: flex-start;
+        margin-bottom: 20px;">
+        
+            <p style="color: black;">Unlock your potential and find the perfect course or program for you or your company with the help of one of our team.</p>
+         
+        </div>
+        
+
+        
+     
+        
+        
+        <div class="button-container" style="align-items: center;
+    justify-content: flex-start; display: flex;">
+        
+          <a style="padding: 0.75rem 1.125rem; border-width: 0.125rem; line-height: 100%; font-weight: 900; text-decoration: none;
+          letter-spacing: 0.7px;
+          text-transform: uppercas; border-radius: 4rem; border: solid 0.188rem black; background: pink;" class="button button--primary button--pill button--md font-family-normal" href="https://hyperisland.com/en/contact?hsLang=en">
+            
+            CONTACT US
+            
+          </a>
+        
+        </div>
+        
+
+    </div>
+    
+  
+
+      
+        <div class="image-container" style="align-items: center;
+        justify-content: flex-start;
+        max-width: 100%;
+        display: flex;">
+        
+            
+            
+          
+          
+            <img class="image" src="https://hyperisland.com/hs-fs/hubfs/HI_Icon_Team-4.png?width=300&amp;height=174&amp;name=HI_Icon_Team-4.png" alt="HI_Icon_Team-4" loading="lazy" width="300" height="174" style="max-width: 100%; height: auto;" srcset="https://hyperisland.com/hs-fs/hubfs/HI_Icon_Team-4.png?width=150&amp;height=87&amp;name=HI_Icon_Team-4.png 150w, https://hyperisland.com/hs-fs/hubfs/HI_Icon_Team-4.png?width=300&amp;height=174&amp;name=HI_Icon_Team-4.png 300w, https://hyperisland.com/hs-fs/hubfs/HI_Icon_Team-4.png?width=450&amp;height=261&amp;name=HI_Icon_Team-4.png 450w, https://hyperisland.com/hs-fs/hubfs/HI_Icon_Team-4.png?width=600&amp;height=348&amp;name=HI_Icon_Team-4.png 600w, https://hyperisland.com/hs-fs/hubfs/HI_Icon_Team-4.png?width=750&amp;height=435&amp;name=HI_Icon_Team-4.png 750w, https://hyperisland.com/hs-fs/hubfs/HI_Icon_Team-4.png?width=900&amp;height=522&amp;name=HI_Icon_Team-4.png 900w" sizes="(max-width: 300px) 100vw, 300px">
+          
+        
+        </div>
+        
+        </div>
+   
+    </section>
+   
+
+
+      <footer class="footer">
+       
+      
+        <div class="container" style="padding: 0 2.5rem;">
+          <div class="footer__row">
+            <div class="footer__column footer__column--menus">
+              <div id="hs_cos_wrapper_footer_menu_left" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module footer-menu widget-type-simple_menu" >
+                <span id="hs_cos_wrapper_footer_menu_left_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_simple_menu" style="" data-hs-cos-general-type="widget" data-hs-cos-type="simple_menu"><div id="hs_menu_wrapper_footer_menu_left_" class="hs-menu-wrapper active-branch flyouts hs-menu-flow-vertical" role="navigation" data-sitemap-name="" data-menu-id="" aria-label="Navigation Menu">
+       
+       <p> 👋 Coming Soon. 
+        
+      
+        We'are designing this site live.  
+        Sorry if you experience some turbulence.</p> <br>
+       <p> Of course, this site is made with AMP! </p>
+      </div></span></div>
+              
+    
+            </div>
+      
+            <div class="divider footer__divider"></div>
+      
+            <div class="footer__column footer__column--contents">
+     
+              <div class="wrapper_footer_logo" style="width: 170px; margin-bottom: 1rem;" >
+                <amp-img src="img/logo_footer.png" class="contain footer-logo " layout="responsive"   width="720"
+                height="177"   ></amp-img>
+            
+              </div>
+
+
+
+
+              
+              <div class="richtext paragraph paragraph--p2">
+                <div id="hs_cos_wrapper_footer_text" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module footer-content widget-type-rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module"><span id="hs_cos_wrapper_footer_text_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="rich_text">
+                  <p>
+                   From UK Garage and Drum and Bass to the broader spectrum of bass music, we provide expert gear reviews, the latest industry news, in-depth artist interviews, and exclusive tutorials. Connect with the bass music community and stay inspired with Bass Scene Magazine.
+                  </p>
+                </span></div>
+              </div>
+              
+              <div id="hs_cos_wrapper_footer_social" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module footer-social" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+      
+      
+      
+      
+      
+      <div class="social-links">
+      
+        
+      
+        
+      
+          
+      
+          
+          
+          
+          
+          
+            
+          
+      
+          
+      
+          <a class="social-links__link" href="https://www.instagram.com/hyperisland" target="_blank" rel="noopener">
+            <span class="icon icon-social icon--instagram icon--white"></span>
+          </a>
+      
+        
+      
+          
+      
+          
+          
+          
+          
+          
+            
+          
+      
+          
+      
+          <a class="social-links__link" href="https://www.facebook.com/hyperisland/" target="_blank" rel="noopener">
+            <span class="icon icon-social icon--facebook icon--white"></span>
+          </a>
+      
+        
+      
+          
+      
+          
+          
+          
+          
+          
+            
+          
+      
+          
+      
+          <a class="social-links__link" href="https://www.linkedin.com/school/214726/admin/feed/posts/" target="_blank" rel="noopener">
+            <span class="icon icon-social icon--linkedin icon--white"></span>
+          </a>
+      
+        
+      
+          
+      
+          
+          
+          
+          
+          
+            
+          
+      
+          
+      
+          <a class="social-links__link" href="https://www.youtube.com/channel/UCef1ZbL39-czXpoGWkGMHhw" target="_blank" rel="noopener">
+            <span class="icon icon-social icon--youtube icon--white"></span>
+          </a>
+      
+        
+      
+      </div></div>
+      
+              <div  class="footer-copyright" ><span class="footer_copyright"><p>© 2024 Bassscene </p></span></div>
+            </div>
+          </div>
+        </div>
+      </footer>
+      
+    </main>
+  </body>
+</html>
+
